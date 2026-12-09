@@ -19,18 +19,18 @@ if platform.is_win then
          username = 'kevin',
          remote_address = 'localhost',
          multiplexing = 'None',
-         default_prog = { 'fish', '-l' },
+         default_prog = { 'zsh', '-l' },
          assume_shell = 'Posix',
       },
    }
 
    options.wsl_domains = {
       {
-         name = 'wsl:ubuntu-fish',
+         name = 'wsl:ubuntu-zsh',
          distribution = 'Ubuntu',
          username = 'kevin',
          default_cwd = '/home/kevin',
-         default_prog = { 'fish', '-l' },
+         default_prog = { 'zsh', '-l' },
       },
       {
          name = 'wsl:ubuntu-bash',
